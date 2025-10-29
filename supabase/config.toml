@@ -1,0 +1,7 @@
+project_id = "oborhhmxzgjkjfzsipqc"
+
+[functions.chat]
+verify_jwt = false
+
+[functions.verify-photo]
+verify_jwt = true
